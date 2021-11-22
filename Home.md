@@ -2,6 +2,10 @@
 Welcome to the CommonAPI documentation
 
 # List of features
+- **Stable** means module is fully developed and its interface is unlikely to change.
+- **Untested** means module is developed, but there were not real tests. As such, it might have game breaking bugs and interface might change
+- **Incomplete** means module is currently is being developed. Such modules can easily change.
+
 Modules:
 Module                                                                                                                 | Stability   | Description
 ----                                                                                                                   |----         | ----
@@ -24,6 +28,8 @@ Custom Machine UI                                                               
 **[StarExtensionSystem](https://github.com/kremnev8/CommonAPI/tree/master/CommonAPI/Systems/StarExtensionSystem)**     | Untested    | Add Extensions to stars to create custom behavior
 **[UtilSystem]()**                                                                                                     | Stable      | Other small utility features
 
+Where items in **bold** represent modules, while items not in bold represent respective module parts<br>
+
 ***
 Data structures:
 Structure          | Stability   | Description
@@ -43,8 +49,3 @@ HarmonyRegisterExtension | Stable      | Group patches using an attribute and pa
 PointsHelper             | Stable      | Utility class to help assigning positions and transforms to Desc classes, like BuildConditionConfig
 UnityThread              | Stable      | Invoke code on the main Unity thread
 Icon Generator           | Stable      | In-game utility that allows to create new icon for buildings. Disabled by default
-
-Where items in **bold** represent modules, while items not in bold represent respective module parts<br>
-- **Stable** means module is fully developed and its interface is unlikely to change.
-- **Untested** means module is developed, but there were not real tests. As such, it might have game breaking bugs and interface might change
-- **Incomplete** means module is currently is being developed. Such modules can easily change.
