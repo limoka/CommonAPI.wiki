@@ -14,14 +14,14 @@ Assember Recipe Types                                                           
 **[PickerExtensionSystem](https://github.com/kremnev8/CommonAPI/tree/master/CommonAPI/Systems/PickerExtenstionSystem)**| Stable      | Extend behavior of Item and Recipe pickers
 ItemPickerExtension                                                                                                    | Stable      | Filter displayed items using a function. Overtake picker behavior
 RecipePickerExtension                                                                                                  | Stable      | Filter displayed recipes using a function
-**[PlanetExtensionSystem]()**                                                                                          | Untested    | Add Extensions to planets to create custom behavior
+**[PlanetExtensionSystem](https://github.com/kremnev8/CommonAPI/tree/master/CommonAPI/Systems/PlanetExtensionSystem)** | Untested    | Add Extensions to planets to create custom behavior
 EntityDataExtensions                                                                                                   | Stable      | Add custom data to EntityData class
 **[CustomDescSystem](https://github.com/kremnev8/CommonAPI/tree/master/CommonAPI/Systems/CustomDescSystem)**           | Untested    | Define custom building descriptions, that can be bound to config files
 PrefabDescExtensions                                                                                                   | Stable      | Add custom data to PrefabDesc class
 **[ComponentSystem](https://github.com/kremnev8/CommonAPI/tree/master/CommonAPI/Systems/ComponentSystem)**             | Untested    | Create buildings with custom behavior and custom UI
 Copy and Paste settings                                                                                                | Untested    | Allow players to copy and paste custom buildings settings
 Custom Machine UI                                                                                                      | Untested    | Add custom UI to custom buildings
-**[StarExtensionSystem]()**                                                                                            | Untested    | Add Extensions to stars to create custom behavior
+**[StarExtensionSystem](https://github.com/kremnev8/CommonAPI/tree/master/CommonAPI/Systems/StarExtensionSystem)**     | Untested    | Add Extensions to stars to create custom behavior
 **[UtilSystem]()**                                                                                                     | Stable      | Other small utility features
 
 ***
